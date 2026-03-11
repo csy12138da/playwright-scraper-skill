@@ -1,0 +1,23 @@
+{
+  "name": "playwright-scraper-skill",
+  "version": "1.2.0",
+  "description": "Playwright-based web scraping skill with anti-bot protection",
+  "main": "scripts/playwright-stealth.js",
+  "scripts": {
+    "simple": "node scripts/playwright-simple.js",
+    "stealth": "node scripts/playwright-stealth.js",
+    "test": "node scripts/playwright-stealth.js https://example.com"
+  },
+  "keywords": [
+    "scraper",
+    "playwright",
+    "puppeteer",
+    "cloudflare",
+    "anti-detection"
+  ],
+  "author": "Simon Chan",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
